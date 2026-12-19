@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dada menu</title>
+<meta name="claude:search" content="Bilingual English and Arabic digital menu for Dada, a Lebanese restaurant, opened from a QR code on a phone. Guests tap a category to jump to manakeesh, sandwiches, salads, appetizers, desserts and drinks, shown as photo cards with names and prices in Egyptian pounds. Olive, cream and brick-orange restaurant menu.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;700;800;900&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2EADB,#1f2714);--card:light-dark(#fbf6ec,#2a3419);--ink:light-dark(#2F3B1E,#F2EADB);--soft:light-dark(#5E5A3A,#c9c3a3);--line:light-dark(#ddd2ba,#3c4828);--olive:#2F3B1E;--orange:#B4502D;--gold:light-dark(#7A5F1F,#C9A65E);--cream:#F2EADB}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Montserrat,system-ui,sans-serif;overflow-x:clip}
+[lang=ar]{font-family:Tajawal,system-ui,sans-serif}
+html{scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--olive);color:var(--cream);text-align:center;padding:26px 16px 22px}
+header img{width:108px;height:108px;display:block;margin:0 auto 12px}
+header h1{margin:0;font:400 34px/1.05 "DM Serif Display",serif}
+header h1 span{font:900 28px/1 Tajawal,sans-serif;margin-inline-start:10px}
+header p{margin:8px 0 0;font-size:14px;color:#C9A65E;font-weight:700}
+</style>
+<header>
+  <img src="img/logo.png" alt="Dada — A Lebanese Mother's Table">
+  <h1>Our menu<span lang="ar">المنيو</span></h1>
+  <p>Makadi Heights, Hurghada · <span lang="ar">مكادي هايتس، الغردقة</span></p>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
+nav a span{font-weight:800}
+nav a.on{background:var(--orange);border-color:var(--orange);color:var(--cream)}
+nav a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<nav id="nav" aria-label="Menu categories"></nav>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:4px 14px 40px}
+section{padding-top:24px}
+section h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+section h2 b{font:400 32px/1.05 "DM Serif Display",serif}
+section h2 span{font:900 26px/1 Tajawal,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line)}
+.pic{position:relative;aspect-ratio:var(--ar,4/3);background:var(--olive)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic.none{display:grid;place-items:center}
+.pic.none svg{width:44px;height:44px}
+.tag{position:absolute;top:8px;left:8px;background:var(--orange);color:var(--cream);border:3px solid var(--cream);border-radius:10px;padding:3px 8px;font:900 11px/1.15 Montserrat,sans-serif;text-transform:uppercase;transform:rotate(-4deg);box-shadow:0 3px 6px rgba(0,0,0,.3);text-align:center}
+.tag span{display:block;font:900 12px/1.1 Tajawal,sans-serif;text-transform:none}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.en{font-weight:800;font-size:15px;line-height:1.25}
+.arn{font:800 17px/1.35 Tajawal,sans-serif;direction:rtl;text-align:right}
+.nt{font-size:12.5px;color:var(--soft);font-weight:500;line-height:1.35}
+.nt [lang=ar]{display:block;direction:rtl;text-align:right;font-size:14px}
+.pr{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.pill{background:var(--orange);color:var(--cream);font-weight:900;font-size:15px;border-radius:10px;padding:5px 10px;white-space:nowrap}
+.pill small{font-weight:700;font-size:11px;margin-inline-end:4px}
+.card.off{opacity:.5}
+.card.off .pill{background:var(--soft)}
+.sold{font-size:12px;font-weight:800;color:var(--soft)}
+#msg{padding:40px 0;text-align:center;color:var(--soft)}
+</style>
+<main id="menu"><p id="msg">Loading the menu… · <span lang="ar">جاري تحميل المنيو</span></p></main>
+
+<style>
+footer{background:var(--olive);color:var(--cream);text-align:center;padding:26px 16px 32px;font-size:14px}
+footer b{display:block;font:400 24px/1.2 "DM Serif Display",serif;margin-bottom:4px}
+footer div{font-size:16px;font-weight:700}
+</style>
+<footer>
+  <b>Prices in Egyptian pounds</b>
+  <div lang="ar">الأسعار بالجنيه المصري</div>
+</footer>
+
+<script>
+{
+// Live prices: paste the Google Sheet "Publish to web" CSV link here. Empty = use menu.json.
+const SHEET_CSV='https://docs.google.com/spreadsheets/d/1LFhRbHmhWhJ5gW9tcCrlT3ffMwxcq0wbfZ6N67mtA_g/gviz/tq?tqx=out:csv&headers=1&sheet=Untitled';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const branch='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40C18 30 28 20 40 8" stroke="#C9A65E" stroke-width="2" fill="none" stroke-linecap="round"/><g fill="#8C8659"><ellipse cx="17" cy="27" rx="7" ry="3" transform="rotate(-60 17 27)"/><ellipse cx="25" cy="25" rx="7" ry="3" transform="rotate(30 25 25)"/><ellipse cx="25" cy="18" rx="7" ry="3" transform="rotate(-60 25 18)"/><ellipse cx="33" cy="17" rx="6" ry="2.6" transform="rotate(30 33 17)"/></g></svg>';
+const yes=v=>/^(yes|y|true|1|نعم)$/i.test(String(v??'').trim());
+const no=v=>/^(no|n|false|0|لا)$/i.test(String(v??'').trim());
+const AR={'manakeesh':'2/1','hot-drinks':'1/1','cold-drinks':'1/1'};
+const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'cat';
+function parseCSV(t){const rows=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}if(f||row.length){row.push(f);rows.push(row)}return rows.filter(r=>r.some(x=>x.trim()))}
+function fromCSV(t){
+  const [h,...rs]=parseCSV(t);const ix=k=>h.findIndex(x=>x.trim().toLowerCase().startsWith(k));
+  const I={c:ix('category'),ca:ix('category (arabic)'),n:ix('item'),na:ix('item (arabic)'),no:ix('note'),noa:ix('note (arabic)'),p:ix('price egp'),p12:ix('price 12'),av:ix('available'),hs:ix('house special'),ph:ix('photo')};
+  const g=(r,k)=>I[k]>=0?(r[I[k]]||'').trim():'';const cats=[],seen={};const items=[];
+  rs.forEach(r=>{const c=g(r,'c');if(!c||!g(r,'n'))return;const id=slug(c);if(!seen[id]){seen[id]=1;cats.push({id,en:c,ar:g(r,'ca')})}
+    items.push({category:id,name_en:g(r,'n'),name_ar:g(r,'na'),note_en:g(r,'no'),note_ar:g(r,'noa'),price:g(r,'p'),price_12:g(r,'p12'),available:g(r,'av'),special:g(r,'hs'),photo:g(r,'ph')})});
+  return {categories:cats,items};
+}
+function card(i){
+  const on=!no(i.available);
+  const tag=yes(i.special)?'<div class="tag">House special<span lang="ar">سبيشال البيت</span></div>':'';
+  const pic=i.photo?`<div class="pic"><img src="img/${esc(i.photo)}.jpg" alt="" loading="lazy">${tag}</div>`:`<div class="pic none">${branch}${tag}</div>`;
+  const note=(i.note_en||i.note_ar)?`<div class="nt">${esc(i.note_en)}${i.note_ar?`<span lang="ar">${esc(i.note_ar)}</span>`:''}</div>`:'';
+  const price=i.price_12?`<span class="pill"><small>6 pcs</small>${esc(i.price)}</span><span class="pill"><small>12 pcs</small>${esc(i.price_12)}</span>`:`<span class="pill">${esc(i.price)}</span>`;
+  return `<article class="card${on?'':' off'}">${pic}<div class="body"><div class="en">${esc(i.name_en)}</div><div class="arn" lang="ar">${esc(i.name_ar)}</div>${note}${on?'':'<div class="sold">Not available today · <span lang="ar">غير متوفر اليوم</span></div>'}<div class="pr">${price}</div></div></article>`;
+}
+function render(d){
+  const nav=document.getElementById('nav'),main=document.getElementById('menu');
+  const cats=d.categories.filter(c=>d.items.some(i=>i.category===c.id));
+  nav.innerHTML=cats.map(c=>`<a href="#${esc(c.id)}" data-c="${esc(c.id)}">${esc(c.en)} <span lang="ar">${esc(c.ar)}</span></a>`).join('');
+  main.innerHTML=cats.map(c=>`<section id="${esc(c.id)}" style="--ar:${AR[c.id]||'4/3'}"><h2><b>${esc(c.en)}</b><span lang="ar">${esc(c.ar)}</span></h2><div class="grid">${d.items.filter(i=>i.category===c.id).map(card).join('')}</div></section>`).join('');
+  main.querySelectorAll('.pic img').forEach(im=>im.addEventListener('error',()=>{const p=im.parentElement;p.classList.add('none');im.outerHTML=branch;}));
+  const links=[...nav.querySelectorAll('a')];
+  links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.c).scrollIntoView({behavior:'smooth'});}));
+  const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.dataset.c===en.target.id));const a=links.find(l=>l.dataset.c===en.target.id);a&&nav.scrollTo({left:a.offsetLeft-16,behavior:'smooth'});}})},{rootMargin:'-80px 0px -70% 0px'});
+  main.querySelectorAll('section').forEach(s=>spy.observe(s));
+}
+const local=()=>fetch('menu.json').then(r=>r.json());
+const live=SHEET_CSV?fetch(SHEET_CSV,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(fromCSV).then(d=>{if(!d.items.length)throw 0;return d}):Promise.reject();
+live.catch(local).then(render).catch(()=>{document.getElementById('msg').textContent='The menu could not load. Please refresh. · تعذّر تحميل المنيو، حدّث الصفحة.'});
+}
+</script>
+</body>
+</html>
