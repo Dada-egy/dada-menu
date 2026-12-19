@@ -48,211 +48,210 @@
 ],
 "items": [
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Zaatar",
 "name_ar": "زعتر",
 "note_en": "",
 "note_ar": "",
-"price": 50,
+"price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_zaatar"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Mixed cheese",
 "name_ar": "جبن مشكل",
 "note_en": "",
 "note_ar": "",
-"price": 65,
+"price": 70,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_mixcheese"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Zaatar & cheese",
 "name_ar": "زعتر بالجبنة",
 "note_en": "",
 "note_ar": "",
-"price": 60,
+"price": 65,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_zaatarcheese"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Muhammara",
 "name_ar": "محمرة",
 "note_en": "",
 "note_ar": "",
-"price": 50,
+"price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_muhamara"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Muhammara with cheese",
 "name_ar": "محمرة بالجبنة",
 "note_en": "",
 "note_ar": "",
-"price": 60,
+"price": 65,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_muhamaracheese"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Labneh",
 "name_ar": "لبنة",
 "note_en": "",
 "note_ar": "",
-"price": 65,
+"price": 70,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_labneh"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Labneh with zaatar",
 "name_ar": "لبنة بالزعتر",
 "note_en": "",
 "note_ar": "",
-"price": 70,
+"price": 75,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_labnehzaatar"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Sujuk with cheese",
 "name_ar": "سجق بالجبنة",
 "note_en": "",
 "note_ar": "",
-"price": 75,
+"price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_sujuk"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Spinach",
 "name_ar": "سبانخ",
 "note_en": "",
 "note_ar": "",
-"price": 50,
+"price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_spinach"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Spinach with cheese",
 "name_ar": "سبانخ بالجبنة",
 "note_en": "",
 "note_ar": "",
-"price": 60,
+"price": 65,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_spinachcheese"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Kishk",
 "name_ar": "كشك",
 "note_en": "",
 "note_ar": "",
-"price": 70,
+"price": 110,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_kishk"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Meat pie",
 "name_ar": "لحم بعجين",
 "note_en": "",
 "note_ar": "",
-"price": 80,
+"price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_meatpie"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Meat pie with cheese",
 "name_ar": "لحم بعجين بالجبنة",
 "note_en": "",
 "note_ar": "",
-"price": 90,
+"price": 95,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "m_meatpiecheese"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Lebanese kaak with labneh",
 "name_ar": "كعك لبناني باللبنة",
 "note_en": "",
 "note_ar": "",
-"price": 110,
+"price": 115,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "k_labneh"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Lebanese kaak with Kiri",
 "name_ar": "كعك لبناني بالكيري",
 "note_en": "",
 "note_ar": "",
-"price": 120,
+"price": 125,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "k_kiri"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Lebanese kaak with Turkish cheese",
 "name_ar": "كعك لبناني بالجبنة التركي",
 "note_en": "",
 "note_ar": "",
-"price": 130,
+"price": 135,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "k_turkish"
 },
 {
-"special": "No",
 "category": "manakeesh",
 "name_en": "Lebanese kaak with chocolate",
 "name_ar": "كعك لبناني بالشوكولاتة",
 "note_en": "",
 "note_ar": "",
-"price": 130,
+"price": 135,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "k_chocolate"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Labneh",
 "name_ar": "لبنة",
@@ -261,10 +260,10 @@
 "price": 75,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_labneh"
 },
 {
-"special": "Yes",
 "category": "sandwiches",
 "name_en": "Dada sandwich",
 "name_ar": "ساندوتش دادا",
@@ -273,10 +272,10 @@
 "price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "Yes",
 "photo": "s_dada"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Grilled halloumi",
 "name_ar": "جبنة حلوم مشوية",
@@ -285,10 +284,10 @@
 "price": 140,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_halloumi"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Falafel",
 "name_ar": "طعمية",
@@ -297,10 +296,10 @@
 "price": 60,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_falafel"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Fried cauliflower",
 "name_ar": "قرنبيط",
@@ -309,10 +308,10 @@
 "price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_cauliflower"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Mutabal (eggplant)",
 "name_ar": "متبل بتنجان",
@@ -321,10 +320,10 @@
 "price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_mutabal"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Hummus with tahini",
 "name_ar": "حمص بطحينة",
@@ -333,10 +332,10 @@
 "price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_hummus"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Mixed cheese",
 "name_ar": "جبن مشكل",
@@ -345,10 +344,10 @@
 "price": 95,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_mixcheese"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "French fries",
 "name_ar": "بطاطس محمرة",
@@ -357,10 +356,10 @@
 "price": 45,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_fries"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Omelette with labneh",
 "name_ar": "أومليت باللبنة",
@@ -369,10 +368,10 @@
 "price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_omeletlabneh"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Vegetable omelette",
 "name_ar": "أومليت خضار",
@@ -381,10 +380,10 @@
 "price": 70,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_vegomelet"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Halawa with cream",
 "name_ar": "حلاوة بالقشطة",
@@ -393,10 +392,10 @@
 "price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_halawa"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Cream with jam",
 "name_ar": "قشطة ومربى",
@@ -405,10 +404,10 @@
 "price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_jam"
 },
 {
-"special": "No",
 "category": "sandwiches",
 "name_en": "Cream with honey",
 "name_ar": "قشطة وعسل",
@@ -417,10 +416,10 @@
 "price": 75,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_honey"
 },
 {
-"special": "No",
 "category": "meat-sandwiches",
 "name_en": "Beef shawarma",
 "name_ar": "شاورما لحمة",
@@ -429,10 +428,10 @@
 "price": 160,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_beefshawarma"
 },
 {
-"special": "No",
 "category": "meat-sandwiches",
 "name_en": "Chicken shawarma",
 "name_ar": "شاورما فراخ",
@@ -441,10 +440,10 @@
 "price": 140,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_chickenshawarma"
 },
 {
-"special": "No",
 "category": "meat-sandwiches",
 "name_en": "Lebanese kofta",
 "name_ar": "كفتة لبنانية",
@@ -453,10 +452,10 @@
 "price": 160,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_kofta"
 },
 {
-"special": "No",
 "category": "meat-sandwiches",
 "name_en": "Lebanese kibbeh",
 "name_ar": "كبة لبنانية",
@@ -465,10 +464,10 @@
 "price": 120,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_kibbeh"
 },
 {
-"special": "No",
 "category": "meat-sandwiches",
 "name_en": "Chicken fajita",
 "name_ar": "فاهيتا فراخ",
@@ -477,10 +476,10 @@
 "price": 145,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "s_fajita"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Tabbouleh",
 "name_ar": "تبولة",
@@ -489,10 +488,10 @@
 "price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_tabbouleh"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Fattoush",
 "name_ar": "فتوش",
@@ -501,10 +500,10 @@
 "price": 90,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_fattoush"
 },
 {
-"special": "Yes",
 "category": "salads-fatteh",
 "name_en": "Dada salad",
 "name_ar": "سلطة دادا",
@@ -513,10 +512,10 @@
 "price": 150,
 "price_12": "",
 "available": "Yes",
+"special": "Yes",
 "photo": "sa_dada"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Eggplant fatteh",
 "name_ar": "فتة بتنجان",
@@ -525,10 +524,10 @@
 "price": 155,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_fatteh_eggplant"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Hummus fatteh",
 "name_ar": "فتة حمص",
@@ -537,22 +536,22 @@
 "price": 160,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_fatteh_hummus"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Falafel fatteh",
 "name_ar": "فتة طعمية",
 "note_en": "",
 "note_ar": "",
-"price": 185,
+"price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_fatteh_falafel"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Tuna salad",
 "name_ar": "سلطة تونة",
@@ -561,10 +560,10 @@
 "price": 180,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_tuna"
 },
 {
-"special": "No",
 "category": "salads-fatteh",
 "name_en": "Pasta salad",
 "name_ar": "سلطة مكرونة متبلة",
@@ -573,10 +572,10 @@
 "price": 120,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "sa_pasta"
 },
 {
-"special": "No",
 "category": "noodles",
 "name_en": "Chicken noodles",
 "name_ar": "نودلز فراخ",
@@ -585,10 +584,10 @@
 "price": 180,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "n_chicken"
 },
 {
-"special": "No",
 "category": "noodles",
 "name_en": "Shrimp noodles",
 "name_ar": "نودلز جمبري",
@@ -597,10 +596,10 @@
 "price": 230,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "n_shrimp"
 },
 {
-"special": "No",
 "category": "noodles",
 "name_en": "Vegetable noodles",
 "name_ar": "نودلز خضار",
@@ -609,10 +608,10 @@
 "price": 175,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "n_veg"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Mini fatayer mix",
 "name_ar": "ميني فطاير ميكس",
@@ -621,10 +620,10 @@
 "price": 55,
 "price_12": 110,
 "available": "Yes",
+"special": "No",
 "photo": "a_fatayer"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Mini manakeesh",
 "name_ar": "ميني مناقيش",
@@ -633,10 +632,10 @@
 "price": 55,
 "price_12": 110,
 "available": "Yes",
+"special": "No",
 "photo": "a_mini"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Rotl mix",
 "name_ar": "روتل ميكس",
@@ -645,10 +644,10 @@
 "price": 75,
 "price_12": 150,
 "available": "Yes",
+"special": "No",
 "photo": "a_rotl"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Kibbeh",
 "name_ar": "كبة",
@@ -657,10 +656,10 @@
 "price": 140,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_kibbeh"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Vegetable spring rolls",
 "name_ar": "سبرينغ رول خضار",
@@ -669,10 +668,10 @@
 "price": 80,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_springroll"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Chicken musakhan rolls",
 "name_ar": "مسخن فراخ",
@@ -681,10 +680,10 @@
 "price": 95,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_musakhan"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Meat sambousek",
 "name_ar": "سمبوسك لحمة",
@@ -693,10 +692,10 @@
 "price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_sambousek_meat"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Cheese sambousek",
 "name_ar": "سمبوسك جبنة",
@@ -705,10 +704,10 @@
 "price": 70,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_sambousek_cheese"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Vine leaves (warak enab)",
 "name_ar": "ورق عنب (يلانجي)",
@@ -717,10 +716,10 @@
 "price": 135,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_warak"
 },
 {
-"special": "No",
 "category": "appetizers",
 "name_en": "Crispy hot dog roll",
 "name_ar": "رول هوت دوج مقرمش",
@@ -729,10 +728,10 @@
 "price": 140,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "a_hotdog"
 },
 {
-"special": "No",
 "category": "desserts",
 "name_en": "Rice pudding",
 "name_ar": "أرز باللبن",
@@ -741,10 +740,10 @@
 "price": 75,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_rice"
 },
 {
-"special": "No",
 "category": "desserts",
 "name_en": "Custard",
 "name_ar": "كاسترد",
@@ -753,10 +752,10 @@
 "price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_custard"
 },
 {
-"special": "No",
 "category": "desserts",
 "name_en": "Jelly",
 "name_ar": "جيلي",
@@ -765,22 +764,22 @@
 "price": 70,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_jelly"
 },
 {
-"special": "No",
 "category": "desserts",
-"name_en": "Cupcakes",
-"name_ar": "كب كيك",
-"note_en": "Box of 6",
-"note_ar": "علبة ٦ قطع",
-"price": 55,
+"name_en": "Mini tart & cupcake mix",
+"name_ar": "ميكس تارت ميني مع كب كيك",
+"note_en": "3 cupcakes + 3 jam tarts (strawberry, fig, apricot)",
+"note_ar": "٣ كب كيك + ٣ تارت مربى (فراولة، تين، مشمش)",
+"price": 125,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_cupcake"
 },
 {
-"special": "No",
 "category": "desserts",
 "name_en": "Date maamoul",
 "name_ar": "معمول بالتمر",
@@ -789,22 +788,34 @@
 "price": 120,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_maamoul"
 },
 {
-"special": "No",
 "category": "desserts",
 "name_en": "Kunafa, namoura or basbousa cup",
 "name_ar": "كنافة، نمورة أو بسبوسة",
 "note_en": "",
 "note_ar": "",
-"price": 50,
+"price": 120,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "x_sweets"
 },
 {
+"category": "desserts",
+"name_en": "Dada premium sweets box",
+"name_ar": "علبة حلويات دادا بريميوم",
+"note_en": "12 pcs: basbousa, kunafa, jam tarts & cupcakes",
+"note_ar": "١٢ قطعة: بسبوسة، كنافة، تارت وكب كيك",
+"price": 210,
+"price_12": "",
+"available": "Yes",
 "special": "No",
+"photo": "x_premium"
+},
+{
 "category": "hot-drinks",
 "name_en": "Turkish coffee",
 "name_ar": "قهوة تركية",
@@ -813,10 +824,10 @@
 "price": 55,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_turkish"
 },
 {
-"special": "No",
 "category": "hot-drinks",
 "name_en": "Lavazza espresso with cream",
 "name_ar": "إسبريسو لافازا بالكريمة",
@@ -825,10 +836,10 @@
 "price": 85,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_espresso"
 },
 {
-"special": "No",
 "category": "hot-drinks",
 "name_en": "Tea",
 "name_ar": "شاي",
@@ -837,10 +848,10 @@
 "price": 35,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_tea"
 },
 {
-"special": "No",
 "category": "hot-drinks",
 "name_en": "Herbal tea",
 "name_ar": "شاي أعشاب",
@@ -849,10 +860,10 @@
 "price": 45,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_herbal"
 },
 {
-"special": "No",
 "category": "hot-drinks",
 "name_en": "Green tea",
 "name_ar": "شاي أخضر",
@@ -861,10 +872,10 @@
 "price": 45,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_green"
 },
 {
-"special": "No",
 "category": "cold-drinks",
 "name_en": "Soft drinks",
 "name_ar": "مشروبات غازية",
@@ -873,10 +884,10 @@
 "price": 35,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_soft"
 },
 {
-"special": "No",
 "category": "cold-drinks",
 "name_en": "Birell",
 "name_ar": "بيريل",
@@ -885,10 +896,10 @@
 "price": 40,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_birell"
 },
 {
-"special": "No",
 "category": "cold-drinks",
 "name_en": "Schweppes",
 "name_ar": "شويبس",
@@ -897,10 +908,10 @@
 "price": 40,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_schweppes"
 },
 {
-"special": "No",
 "category": "cold-drinks",
 "name_en": "Small water",
 "name_ar": "مياه صغيرة",
@@ -909,6 +920,7 @@
 "price": 15,
 "price_12": "",
 "available": "Yes",
+"special": "No",
 "photo": "d_water"
 }
 ]
