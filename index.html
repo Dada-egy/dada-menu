@@ -79,6 +79,36 @@ footer{background:var(--olive);color:var(--cream);text-align:center;padding:26px
 footer b{display:block;font:400 24px/1.2 "DM Serif Display",serif;margin-bottom:4px}
 footer div{font-size:16px;font-weight:700}
 </style>
+<style>
+.contact{background:var(--card);border-top:2px solid var(--gold);padding:24px 16px}
+.contact .in{max-width:1000px;margin:0 auto;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cbox{background:var(--bg);border:1.5px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
+.cbox h3{margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:8px;font:400 24px/1.1 "DM Serif Display",serif}
+.cbox h3 span{font:800 20px/1 Tajawal,sans-serif}
+.num{font:900 24px/1.2 Montserrat,sans-serif;letter-spacing:.02em;direction:ltr}
+.cbox p{margin:0;font-size:14px;color:var(--soft)}
+.cbox p [lang=ar]{display:block;direction:rtl;text-align:right;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--orange);color:var(--cream);font:800 15px Montserrat,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:var(--olive)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<section class="contact" id="contact" aria-label="Call and pay">
+ <div class="in">
+  <div class="cbox">
+   <h3>Call us<span lang="ar">اتصل بينا</span></h3>
+   <div class="num">01501050441</div>
+   <p>Orders and questions<span lang="ar">للطلبات والاستفسارات</span></p>
+   <div class="btns"><a class="btn" href="tel:+201501050441">Call · اتصل</a></div>
+  </div>
+  <div class="cbox">
+   <h3>Pay with InstaPay<span lang="ar">ادفع بإنستاباي</span></h3>
+   <div class="num">01501050441</div>
+   <p>Send to this number in the InstaPay app<span lang="ar">حوّل على الرقم ده من تطبيق إنستاباي</span></p>
+   <div class="btns"><button class="btn alt" type="button" id="copyNum">Copy number · انسخ الرقم</button></div>
+  </div>
+ </div>
+</section>
 <footer>
   <b>Prices in Egyptian pounds</b>
   <div lang="ar">الأسعار بالجنيه المصري</div>
@@ -122,6 +152,9 @@ function render(d){
   const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.dataset.c===en.target.id));const a=links.find(l=>l.dataset.c===en.target.id);a&&nav.scrollTo({left:a.offsetLeft-16,behavior:'smooth'});}})},{rootMargin:'-80px 0px -70% 0px'});
   main.querySelectorAll('section').forEach(s=>spy.observe(s));
 }
+const cb=document.getElementById('copyNum');
+cb&&cb.addEventListener('click',()=>{const t=cb.textContent;const done=()=>{cb.textContent='Copied · تم النسخ';setTimeout(()=>cb.textContent=t,2000)};
+ (navigator.clipboard?navigator.clipboard.writeText('01501050441'):Promise.reject()).then(done).catch(()=>{cb.textContent='01501050441';});});
 const local=()=>fetch('menu.json').then(r=>r.json());
 const live=SHEET_CSV?fetch(SHEET_CSV,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(fromCSV).then(d=>{if(!d.items.length)throw 0;return d}):Promise.reject();
 live.catch(local).then(render).catch(()=>{document.getElementById('msg').textContent='The menu could not load. Please refresh. · تعذّر تحميل المنيو، حدّث الصفحة.'});
