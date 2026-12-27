@@ -660,54 +660,6 @@
 "photo": "x_jelly"
 },
 {
-"category": "desserts",
-"name_en": "Mini tart & cupcake mix",
-"name_ar": "ميكس تارت ميني مع كب كيك",
-"note_en": "3 cupcakes + 3 jam tarts (strawberry, fig, apricot)",
-"note_ar": "٣ كب كيك + ٣ تارت مربى (فراولة، تين، مشمش)",
-"price": 125,
-"price_12": "",
-"available": "Yes",
-"special": "No",
-"photo": "x_cupcake"
-},
-{
-"category": "desserts",
-"name_en": "Date maamoul",
-"name_ar": "معمول بالتمر",
-"note_en": "6 pcs",
-"note_ar": "٦ قطع",
-"price": 120,
-"price_12": "",
-"available": "Yes",
-"special": "No",
-"photo": "x_maamoul"
-},
-{
-"category": "desserts",
-"name_en": "Kunafa & basbousa box",
-"name_ar": "علبة كنافة وبسبوسة",
-"note_en": "6 pcs: 3 kunafa + 3 basbousa (namoura)",
-"note_ar": "٦ قطع: ٣ كنافة + ٣ بسبوسة",
-"price": 120,
-"price_12": "",
-"available": "Yes",
-"special": "No",
-"photo": "x_sweets"
-},
-{
-"category": "desserts",
-"name_en": "Dada premium sweets box",
-"name_ar": "علبة حلويات دادا بريميوم",
-"note_en": "12 pcs: basbousa, kunafa, jam tarts & cupcakes",
-"note_ar": "١٢ قطعة: بسبوسة، كنافة، تارت وكب كيك",
-"price": 210,
-"price_12": "",
-"available": "Yes",
-"special": "No",
-"photo": "x_premium"
-},
-{
 "category": "hot-drinks",
 "name_en": "Turkish coffee",
 "name_ar": "قهوة تركية",
