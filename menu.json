@@ -648,6 +648,18 @@
 "photo": "a_hotdog"
 },
 {
+"category": "appetizers",
+"name_en": "Box of fries",
+"name_ar": "بكت بطاطس",
+"note_en": "",
+"note_ar": "",
+"price": 40,
+"price_12": "",
+"available": "Yes",
+"special": "No",
+"photo": "a_fries"
+},
+{
 "category": "desserts",
 "name_en": "Rice pudding",
 "name_ar": "أرز باللبن",
