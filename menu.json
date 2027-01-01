@@ -301,15 +301,15 @@
 },
 {
 "category": "sandwiches",
-"name_en": "Mutabal (eggplant)",
-"name_ar": "متبل بتنجان",
+"name_en": "Fried cauliflower",
+"name_ar": "قرنبيط",
 "note_en": "",
 "note_ar": "",
-"price": 55,
+"price": 75,
 "price_12": "",
 "available": "Yes",
 "special": "No",
-"photo": "s_mutabal"
+"photo": "s_cauliflower"
 },
 {
 "category": "sandwiches",
