@@ -349,6 +349,18 @@
 },
 {
 "category": "sandwiches",
+"name_en": "Omelette with labneh",
+"name_ar": "أومليت باللبنة",
+"note_en": "",
+"note_ar": "",
+"price": 95,
+"price_12": "",
+"available": "Yes",
+"special": "No",
+"photo": "s_omeletlabneh"
+},
+{
+"category": "sandwiches",
 "name_en": "Vegetable omelette",
 "name_ar": "أومليت خضار",
 "note_en": "",
@@ -598,6 +610,18 @@
 "available": "Yes",
 "special": "No",
 "photo": "a_sambousek_meat"
+},
+{
+"category": "appetizers",
+"name_en": "Cheese sambousek",
+"name_ar": "سمبوسك جبنة",
+"note_en": "6 pcs",
+"note_ar": "٦ قطع",
+"price": 95,
+"price_12": "",
+"available": "Yes",
+"special": "No",
+"photo": "a_sambousek_cheese"
 },
 {
 "category": "appetizers",
