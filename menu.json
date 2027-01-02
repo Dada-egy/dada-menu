@@ -660,6 +660,18 @@
 "photo": "a_fries"
 },
 {
+"category": "appetizers",
+"name_en": "Falafel",
+"name_ar": "طعمية",
+"note_en": "6 pcs",
+"note_ar": "٦ قطع",
+"price": 50,
+"price_12": "",
+"available": "Yes",
+"special": "No",
+"photo": "a_falafel"
+},
+{
 "category": "desserts",
 "name_en": "Rice pudding",
 "name_ar": "أرز باللبن",
